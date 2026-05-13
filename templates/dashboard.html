@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+{% load static %}
+{% block body %}
+
+<section class="auth-section">
+    <div class="auth-card">
+
+        <h2 class="text-center">Sensor Dashboard</h2>
+        <p class="text-center">Enter real-time environment sensor values</p>
+
+        <form method="post">
+            {% csrf_token %}
+
+            <!-- Row 1 -->
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label><i class="fa fa-sun-o"></i>LDR (Light Intensity)</label>
+                        <input type="text" name="ldr" class="form-control"
+                               placeholder="Enter LDR value" required>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label><i class="fa fa-thermometer-half"></i> DHT11 Temperature (°C)</label>
+                        <input type="text" step="0.1" name="temperature"
+                               class="form-control" placeholder="Enter temperature" required>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 2 -->
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label><i class="fa fa-tint"></i>Humidity (%)</label>
+                        <input type="text" step="0.1" name="humidity"
+                               class="form-control" placeholder="Enter humidity" required>
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="form-group">
+                        <label><i class="fa fa-fire"></i> MQ3 Gas Level</label>
+                        <input type="text" name="mq3"
+                               class="form-control" placeholder="Enter MQ3 value" required>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Row 3 -->
+            <div class="form-group">
+                <label><i class="fa fa-cloud-rain"></i>Raindrop Sensor</label>
+                <input type="text" name="mq3"
+                               class="form-control" placeholder="Enter MQ3 value" required>
+            </div>
+
+            <button type="submit" class="btn btn-success btn-block auth-btn">
+                Save Sensor Data
+            </button>
+
+        </form>
+
+    </div>
+</section>
+
+<br><br>
+{% endblock body %}

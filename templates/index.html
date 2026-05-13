@@ -1,0 +1,132 @@
+{% extends "base.html" %}
+{% block body %}
+
+        <!--Home Sections-->
+
+        <section id="home" class="home">
+            <div class="container">
+                <div class="row">
+                    <div class="main_home">
+                        <div class="col-md-6">
+                            <div class="home_text">
+                                <h1 class="text-white">Get the most fun weather app</h1>
+                            </div>
+
+                            <div class="home_btns m-top-40">
+                                <a href="log_in" 
+                                    class="btn btn-danger m-top-20">Login</a>
+                                <a href="register" class="btn btn-primary m-top-20">Register</a>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6">
+                            <div class="phone_one phone_attr1 text-center sm-m-top-50">
+                                <div class="attr_deg">9&deg;</div>
+                                <div class="attr_rio text-uppercase">Rio</div>
+                                <div class="attr_sun text-uppercase text-white">Sunny</div>
+                                <div class="attr_lon text-uppercase text-white">London</div>
+                                <img src="static/assets/images/phone01.png" alt="" />
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="scrooldown">
+                        <a href="#features"><i class="fa fa-chevron-down"></i></a>
+                    </div>
+
+                </div><!--End off row-->
+            </div><!--End off container -->
+        </section> <!--End off Home Sections-->
+
+
+
+        <!--Featured Section-->
+        <section id="features" class="features">
+            <div class="container">
+                <div class="row">
+                    <div class="main_features p-top-100">
+                        <div class="col-md-8 col-md-offset-2 col-sm-12 col-xs-12">
+                            <div class="head_title text-center">
+                                <h2>Smart Weather Features</h2>
+                                <h5>Accurate. Real-time. Reliable.</h5>
+
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="features_item sm-m-top-30">
+                                <div class="f_item_icon">
+                                    <i class="icon icon-diamond6"></i>
+                                </div>
+                                <div class="f_item_text">
+                                    <h3>Real-Time Forecast</h3>
+                                    <p>
+                                        Get live weather updates with accurate temperature, humidity, and wind data
+                                        based on your current location.
+                                    </p>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="features_item sm-m-top-30">
+                                <div class="f_item_icon">
+                                    <i class="icon icon-layers2"></i>
+                                </div>
+                                <div class="f_item_text">
+                                    <h3>Severe Weather Alerts</h3>
+                                    <p>
+                                        Stay safe with instant alerts for storms, heavy rain, heatwaves, and extreme
+                                        weather conditions.
+                                    </p>
+
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="features_item sm-m-top-30">
+                                <div class="f_item_icon">
+                                    <i class="icon icon-business-32"></i>
+                                </div>
+                                <div class="f_item_text">
+                                    <h3>Multi-City Tracking</h3>
+                                    <p>
+                                        Monitor weather conditions for multiple cities at once—perfect for travelers,
+                                        planners, and daily commuters.
+                                    </p>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div><!-- End off row -->
+            </div><!-- End off container -->
+        </section><!-- End off Featured Section-->
+
+
+
+        <section>
+            <div class="container">
+                <div class="row">
+                    <div class="main_drag roomy-50">
+                        <div class="col-md-12">
+                            <div class="swiper-container">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide"
+                                        style="background-image:url(static/assets/images/drag1.png)"></div>
+                                    <div class="swiper-slide"
+                                        style="background-image:url(static/assets/images/drag3.png)"></div>
+                                    <div class="swiper-slide"
+                                        style="background-image:url(static/assets/images/drag2.png)"></div>
+                                </div>
+                                <!-- If we need navigation buttons -->
+                                <div class="swiper-button-prev"></div>
+                                <div class="swiper-button-next"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+{% endblock body %}
